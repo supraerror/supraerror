@@ -1,4 +1,4 @@
-<img src="window.svg" width="100%" alt="supraerror, keeper of the morgue">
+[![window](https://raw.githubusercontent.com/supraerror/supraerror/refs/heads/main/window.svg)](#)
 
 | _welcome, visitor_                                                                                                                                   |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
