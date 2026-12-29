@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" role="img" aria-labelledby="t" font-family="Iosevka, 'JetBrains Mono', 'DejaVu Sans Mono', 'Courier New', monospace" fill="#e0e0ff">
+  <title id="t">blog.morgue.be, notes from the keeper</title>
+  <rect x="1" y="1" width="418" height="78" fill="#050508" stroke="#e0e0ff" stroke-width="2"/>
+  <text x="20" y="49" font-size="26" font-weight="700" letter-spacing="-1">blog<tspan fill="#ff0066">.morgue.be</tspan></text>
+  <text x="400" y="48" font-size="24" text-anchor="end">→</text>
+</svg>

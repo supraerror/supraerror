@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" role="img" aria-labelledby="t" font-family="Iosevka, 'JetBrains Mono', 'DejaVu Sans Mono', 'Courier New', monospace" fill="#e0e0ff">
+  <!-- read aloud by screen readers -->
+  <title id="t">supraerror, keeper of morgue.be: an old Lisp Machine window with a dead rabbit in it</title>
+  <style>
+    .roll { animation: roll 22s linear infinite }
+    .scan { animation: scan 5s steps(10) infinite }
+    @keyframes roll { to { transform: translateX(-638.4px) } }
+    @keyframes scan { to { transform: translateY(150px) } }
+    @media (prefers-reduced-motion: reduce) { .roll, .scan { animation: none } }
+  </style>
+  <defs>
+    <!-- 2x2 pixel checkerboard, repeated to make the dither -->
+    <pattern id="d" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0 0h1v1H0zM1 1h1v1H1z" fill-opacity=".28"/></pattern>
+    <!-- visible area of the banner -->
+    <clipPath id="b"><rect x="6" y="38" width="838" height="172"/></clipPath>
+    <!-- visible area of the bottom bar, hides the text that sticks out -->
+    <clipPath id="c"><rect x="6" y="210" width="838" height="34"/></clipPath>
+  </defs>
+  <!-- black background -->
+  <rect width="850" height="250" fill="#050508"/>
+  <!-- thin outer border -->
+  <rect x=".5" y=".5" width="849" height="249" fill="none" stroke="#e0e0ff"/>
+  <!-- thick inner border -->
+  <rect x="5" y="5" width="840" height="240" fill="none" stroke="#e0e0ff" stroke-width="2"/>
+  <!-- window title -->
+  <text x="16" y="26" font-size="14" font-weight="700" font-style="italic">Dynamic Morgue Listener 1 — GITHUB:&gt;README.md.newest</text>
+  <!-- Bury, Expand and Kill buttons, just for show -->
+  <rect x="664" y="11" width="48" height="20" fill="#050508" stroke="#e0e0ff"/><text x="688.0" y="26" text-anchor="middle" font-size="13">Bury</text><rect x="718" y="11" width="62" height="20" fill="#050508" stroke="#e0e0ff"/><text x="749.0" y="26" text-anchor="middle" font-size="13">Expand</text><rect x="786" y="11" width="48" height="20" fill="#050508" stroke="#e0e0ff"/><text x="810.0" y="26" text-anchor="middle" font-size="13">Kill</text>
+  <!-- banner: dither, then the moving line -->
+  <g clip-path="url(#b)"><rect x="6" y="38" width="838" height="172" fill="url(#d)"/><rect class="scan" x="6" y="50" width="838" height="6" fill-opacity=".18"/></g>
+  <!-- name plate shadow, same size as the plate but 6px lower and to the right -->
+  <rect x="38" y="70" width="360" height="100"/>
+  <!-- name plate -->
+  <rect x="32" y="64" width="360" height="100" fill="#050508" stroke="#e0e0ff" stroke-width="2"/>
+  <!-- name, with "error" in pink -->
+  <text x="52" y="129" font-size="42" font-weight="700" letter-spacing="-1">supra<tspan fill="#ff0066">error</tspan></text>
+  <!-- dead rabbit, the morgue.be logo -->
+  <svg x="640" y="52" width="150" height="150" viewBox="108 -23 1160 1160"><path fill="#050508" stroke="#050508" stroke-width="60" stroke-linejoin="round" d="M365 612C330 555 295 480 284 425C270 350 295 287 335 287C375 287 392 335 405 370C418 405 432 440 440 470C442 380 462 220 497 220C535 220 555 340 553 425C551 490 540 540 530 578C585 500 665 435 755 435C900 435 1010 540 1045 684C1120 672 1163 715 1162 762C1161 805 1140 832 1115 848C1160 846 1195 847 1228 853C900 905 450 905 148 858C195 852 240 850 280 850C268 820 265 790 267 760C270 680 310 625 365 612ZM356 692L364 686L408 712L452 686L460 692L428 732L460 772L452 778L408 752L364 778L356 772L388 732Z"/><path fill="#e0e0ff" fill-rule="evenodd" d="M365 612C330 555 295 480 284 425C270 350 295 287 335 287C375 287 392 335 405 370C418 405 432 440 440 470C442 380 462 220 497 220C535 220 555 340 553 425C551 490 540 540 530 578C585 500 665 435 755 435C900 435 1010 540 1045 684C1120 672 1163 715 1162 762C1161 805 1140 832 1115 848C1160 846 1195 847 1228 853C900 905 450 905 148 858C195 852 240 850 280 850C268 820 265 790 267 760C270 680 310 625 365 612ZM356 692L364 686L408 712L452 686L460 692L428 732L460 772L452 778L408 752L364 778L356 772L388 732Z"/><path fill="#ff0066" d="M356 692L364 686L408 712L452 686L460 692L428 732L460 772L452 778L408 752L364 778L356 772L388 732Z"/></svg> <!--Rabbit-->
+  <!-- lines above and below the banner -->
+  <path d="M6 38H844M6 210H844" stroke="#e0e0ff"/>
+  <!-- scrolling projects: 3 identical copies, each 638.4 after the last, change all 3 together -->
+  <g clip-path="url(#c)" font-size="14"><g class="roll">
+    <text x="12.0" y="232" textLength="630.0">✝ gle621 ✝ janet-faker ✝ single_line_macro ✝ tagcode ✝ better-optional-java</text>
+    <text x="650.4" y="232" textLength="630.0">✝ gle621 ✝ janet-faker ✝ single_line_macro ✝ tagcode ✝ better-optional-java</text>
+    <text x="1288.8" y="232" textLength="630.0">✝ gle621 ✝ janet-faker ✝ single_line_macro ✝ tagcode ✝ better-optional-java</text>
+  </g></g>
+</svg>
